@@ -8,14 +8,16 @@ Boogie Builder is an interactive online game where you can add and remove loopin
 * Adjust tempo
 * Colorful interface visualizes the custom groove
 
+## Wireframe
+
+![Boogie Builder Wireframe](https://github.com/joedspin/BoogieBuilder/blob/master/assets/images/BoogieBuilderWireframe.png)
+
 ### Technology Used
 
 * JavaScript
 * Webpack
 * HTML5 Canvas
 * Tone.js
-
-![Boogie Builder Wireframe](https://github.com/joedspin/BoogieBuilder/blob/master/assets/images/BoogieBuilderWireframe.png)
 
 [next page >](https://github.com/joedspin/BoogieBuilder/wiki/concerns)
 
