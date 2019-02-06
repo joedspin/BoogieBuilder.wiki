@@ -17,6 +17,7 @@ Boogie Builder is an interactive online game where you can add and remove loopin
 
 ![Boogie Builder Wireframe](https://github.com/joedspin/BoogieBuilder/blob/master/assets/images/BoogieBuilderWireframe.png)
 
+[next page >](https://github.com/joedspin/BoogieBuilder/wiki/concerns)
 
 
 
