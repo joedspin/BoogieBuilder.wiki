@@ -15,6 +15,7 @@ Boogie Builder is an interactive online game where you can add and remove loopin
 * HTML5 Canvas
 * Tone.js
 
+![Boogie Builder Wireframe](BoogieBuilder/assets/images/BoogieBuilderWireframe.png)
 
 
 
