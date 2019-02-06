@@ -5,4 +5,4 @@ I read from some other projects that metronomic timing in the browser is impreci
 It seems to make sense to build up the player as a Stage class with SoundNode child objects. Each SoundNode will have `#play` and `#show` methods as well as `#tone` and `#visual` properties
 
 
-
+[next page >](https://github.com/joedspin/BoogieBuilder/wiki/mvp-List)
