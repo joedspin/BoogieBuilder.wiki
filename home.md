@@ -5,8 +5,8 @@ Boogie Builder is an interactive online game where you can add and remove loopin
 
 * Start, pause, and clear the loop
 * Choose from several different drum, guitar, vocal, and string loops to build a groove
-* Adjust tempo
 * Colorful interface visualizes the custom groove
+* Switch themes for different color palette and a different song
 
 ## Wireframe
 
@@ -17,7 +17,7 @@ Boogie Builder is an interactive online game where you can add and remove loopin
 * JavaScript
 * Webpack
 * HTML5 Canvas
-* Tone.js
+* AudioContext
 
 [next page >](https://github.com/joedspin/BoogieBuilder/wiki/concerns)
 
